@@ -6,7 +6,7 @@ AI Engineer building AI-enabled software, with quality and security built in.
 - Testing with: Playwright, Cypress
 - Learning: retrieval, agents, AI evals, backend systems and security
 - Writing and projects: diartejm.dev (coming soon)
-- Contact: hello@diartejm.dev
+- Contact: diartejm@proton.me
 - You can also catch me interacting a lot with the Boot.dev community and on that platform. My profile is below.
 <p align="center">
   <img src="https://api.boot.dev/v1/users/public/b8185500-7348-42f1-b189-a8dd48e8c541/thumbnail" >
